@@ -1,5 +1,6 @@
 Welcome to the AI4OT wiki!
-**************************************************************************************************************i
+**************************************************************************************************************
+
 #THEME BACKGROUND:
 
 In addition to size and scope, OT networks involve myriad types of devices connecting to

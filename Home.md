@@ -36,7 +36,7 @@ so where are these protocols used in the industry?
 Anywhere where we have to read and write data to and from the devices to control and monitor
 their activities
 
-for ex: an industrial system using pumps to control the water level in their plant, uses different sensors to
+for example: an industrial system using pumps to control the water level in their plant, uses different sensors to
 monitor the level of water so in this case, the water pump and the sensor can be connected
 to systems different systems which are connected to a common center(say Master station). The master station controls the
 water pump and the sensor readings, these i/o signals are sent on protocols like Modbus, IEC101, and DNP3.
